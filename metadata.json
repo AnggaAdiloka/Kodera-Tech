@@ -1,0 +1,6 @@
+{
+  "name": "KODERA - Tech & Creative Studio",
+  "description": "A Swiss-Minimalist portfolio for KODERA. One-stop solution bridging Data, Logic, and Design. Services: Mobile, Web, Data Mining, UI/UX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
